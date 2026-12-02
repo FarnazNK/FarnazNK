@@ -4,7 +4,7 @@
 
 **Python · FastAPI · PostgreSQL · React · TypeScript · LLMs**
 
-[LinkedIn](https://www.linkedin.com/in/farnaz-nasehi/) · [Featured projects](#featured-projects)
+[LinkedIn](https://www.linkedin.com/in/farnaz-nasehi/)
 
 I build secure backend services, reliable AI-powered applications, and end-to-end software products. I focus on API architecture, data privacy, AI evaluation, automated testing, and cloud infrastructure.
 
