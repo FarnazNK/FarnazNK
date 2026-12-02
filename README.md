@@ -20,7 +20,7 @@ AI platform that answers questions using documents and provides citations.
 
 ### [FinVision](https://github.com/FarnazNK/finvision)
 
-Financial dashboard with an AI assistant and simulated market data.
+Financial dashboard with Finnhub market quotes, portfolio analytics, and an AI assistant.
 
 - Verifies AI-generated figures against calculated results.
 - Masks sensitive financial data before sending requests to the model.
@@ -45,4 +45,4 @@ E-commerce application with secure authentication and payment processing.
 **AI:** RAG, LLM tool calling, MCP, AI evaluations  
 **Infrastructure & testing:** AWS, Terraform, Docker, GitHub Actions, pytest, Playwright
 
-*All demos use synthetic or simulated data.*
+*FinVision supports live market quotes through Finnhub. Demo portfolios and transactions use sample data.*
