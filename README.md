@@ -50,4 +50,4 @@ E-commerce application with secure authentication and payment processing.
 
 **Software Engineering:** System Design, Database Design, Automated Testing, Static Analysis, Secure Software Development
 
-**Infrastructure & DevOps:** AWS, Terraform, Docker, GitHub Actions, CI/CD, pytest, Playwright
+**Infrastructure & DevOps:** AWS, Terraform, Docker, Kubernetes, GitHub Actions, CI/CD, pytest, Playwright
