@@ -38,10 +38,16 @@ E-commerce application with secure authentication and payment processing.
 
 [Live demo](https://secureshop-storefront.vercel.app) · [API docs](https://secureshop-api.vercel.app/api/reference)
 
-## Technical skills
+## Technical Skills
 
-**Backend:** Python, FastAPI, PostgreSQL, Redis  
-**Frontend:** React, TypeScript, Tailwind CSS  
-**AI:** RAG, LLM tool calling, MCP, AI evaluations  
-**Infrastructure & testing:** AWS, Terraform, Docker, GitHub Actions, pytest, Playwright
+**Backend:** Python, FastAPI, PostgreSQL, Redis, REST APIs
 
+**Frontend:** React, TypeScript, Next.js, Tailwind CSS
+
+**AI & LLM Engineering:** Agentic AI, Multi-Agent Orchestration, RAG, MCP, LLM Tool Calling, Structured Outputs, AI Evaluations, Guardrails
+
+**AI-Native Development:** Claude Code, Prompt Engineering, Context Engineering, Agent Harness Engineering, Skills, Hooks, Subagents
+
+**Software Engineering:** System Design, Database Design, Automated Testing, Static Analysis, Secure Software Development
+
+**Infrastructure & DevOps:** AWS, Terraform, Docker, GitHub Actions, CI/CD, pytest, Playwright
