@@ -6,46 +6,23 @@ I build secure APIs, full-stack applications, and AI systems that are tested for
 
 [LinkedIn](https://www.linkedin.com/in/farnaz-nasehi/)
 
-## Contents
-
-- [Featured projects](#featured-projects)
-- [Technical skills](#technical-skills)
-
 ## Featured projects
 
 ### [Grounded Agent Platform](https://github.com/FarnazNK/grounded-agent-platform)
 
-AI platform that answers questions using documents and provides citations.
-
-- Isolates customer data using PostgreSQL Row-Level Security.
-- Enforces agent permissions outside the AI model.
-- Runs automated accuracy, security, and latency evaluations in CI.
+Document-grounded AI platform with cited answers, PostgreSQL Row-Level Security, externally enforced agent permissions and automated accuracy, security and latency evaluations.
 
 [Live demo](https://grounded-agent-web.vercel.app) · [API docs](https://grounded-agent-api.vercel.app/docs)
 
 ### [FinVision — Investment Analytics & Financial AI](https://github.com/FarnazNK/finvision)
 
-Investment management reference platform combining portfolio monitoring, quantitative risk analysis, governed financial AI and a controlled software delivery pipeline.
+Investment analytics platform for portfolio monitoring, quantitative risk management, constrained portfolio optimization, investment-policy review, scenario analysis and performance measurement (TWR/XIRR). Includes governed financial AI with numerical citations, privacy masking and read-only MCP tools, alongside a controlled LangGraph software factory. Validated by [371 passing application tests](https://github.com/FarnazNK/finvision/actions/runs/47595659443) and [20/20 live local-model evaluations](https://github.com/FarnazNK/finvision/actions/runs/47594985624). The public dashboard uses simulated data; no trade execution.
 
-- **Investment management:** data-quality checks, investment-policy exceptions, stress scenarios, review-report export, time-weighted return (TWR) and money-weighted return (XIRR).
-- **Quantitative finance:** constrained Markowitz optimization, efficient frontier, VaR/CVaR, covariance estimation, FX valuation and walk-forward backtesting.
-- **Financial AI:** deterministic portfolio analytics, numerical citations, privacy masking, read-only MCP tools, input screening and fallback responses.
-- **Agentic software factory:** LangGraph, Ollama and Qwen orchestrate scoped engineering proposals, independent validation and human-controlled PR review.
-- **Validation:** [371 passing application tests](https://github.com/FarnazNK/finvision/actions/runs/47595659443) (119 frontend, 252 backend; one skipped), [20/20 live local-model evaluations](https://github.com/FarnazNK/finvision/actions/runs/47594985624) and a numerical privacy regression fixture.
-
-**Stack:** React, TypeScript, FastAPI, PostgreSQL, NumPy, SciPy, LangGraph, GitHub Actions.
-
-[Live demo](https://farnaznk.github.io/finvision/) · [Dashboard](https://farnaznk.github.io/finvision/app) · [API docs](https://finvision-api.vercel.app/docs) · [Architecture](https://github.com/FarnazNK/finvision#architecture) · [Investment methodology](https://github.com/FarnazNK/finvision/blob/main/docs/investment-process.md)
-
-*Reference implementation: synthetic dashboard data, advanced financial APIs, optional market-data integration and a separate software factory pilot. No trade execution.*
+[Live demo](https://farnaznk.github.io/finvision/) · [Dashboard](https://farnaznk.github.io/finvision/app) · [API docs](https://finvision-api.vercel.app/docs) · [Architecture](https://github.com/FarnazNK/finvision#architecture)
 
 ### [SecureShop](https://github.com/FarnazNK/secureshop-ecommerce)
 
-E-commerce application with secure authentication and payment processing.
-
-- Refresh-token rotation and role-based access control.
-- Stripe payments with verified webhooks.
-- Inventory protected against overselling, tested under load.
+E-commerce platform with secure authentication, refresh-token rotation, role-based access control, Stripe payment processing, verified webhooks and inventory concurrency controls tested under load.
 
 [Live demo](https://secureshop-storefront.vercel.app) · [API docs](https://secureshop-api.vercel.app/api/reference)
 
