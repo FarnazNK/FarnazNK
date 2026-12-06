@@ -6,6 +6,11 @@ I build secure APIs, full-stack applications, and AI systems that are tested for
 
 [LinkedIn](https://www.linkedin.com/in/farnaz-nasehi/)
 
+## Contents
+
+- [Featured projects](#featured-projects)
+- [Technical skills](#technical-skills)
+
 ## Featured projects
 
 ### [Grounded Agent Platform](https://github.com/FarnazNK/grounded-agent-platform)
@@ -18,18 +23,21 @@ AI platform that answers questions using documents and provides citations.
 
 [Live demo](https://grounded-agent-web.vercel.app) · [API docs](https://grounded-agent-api.vercel.app/docs)
 
-### [FinVision — Financial AI & Agentic Software Factory](https://github.com/FarnazNK/finvision)
+### [FinVision — Investment Analytics & Financial AI](https://github.com/FarnazNK/finvision)
 
-End-to-end investment analytics platform built with React, TypeScript, FastAPI and PostgreSQL, combining portfolio monitoring, quantitative risk models and governed AI.
+Investment management reference platform combining portfolio monitoring, quantitative risk analysis, governed financial AI and a controlled software delivery pipeline.
 
-- **Quantitative finance:** Markowitz portfolio optimization, efficient frontier, VaR/CVaR, covariance estimation, multi-currency valuation and walk-forward backtesting through dedicated APIs.
-- **Financial AI:** LLM tool calling and MCP integration, deterministic calculations, numerical citations, privacy masking, prompt-injection screening and fallback mechanisms.
-- **Agentic software factory:** LangGraph, Ollama, Qwen and GitHub Actions orchestrate architecture, development, security and QA agents with independent CI validation, bounded repair and human approval. Demonstrated a validated candidate branch; manual PR creation followed.
-- **Engineering evidence:** 361 documented application tests (including 79 quantitative tests), 20/20 offline AI evaluations and a privacy regression test reducing matching customer figures from 38 to zero.
+- **Investment management:** data-quality checks, investment-policy exceptions, stress scenarios, review-report export, time-weighted return (TWR) and money-weighted return (XIRR).
+- **Quantitative finance:** constrained Markowitz optimization, efficient frontier, VaR/CVaR, covariance estimation, FX valuation and walk-forward backtesting.
+- **Financial AI:** deterministic portfolio analytics, numerical citations, privacy masking, read-only MCP tools, input screening and fallback responses.
+- **Agentic software factory:** LangGraph, Ollama and Qwen orchestrate scoped engineering proposals, independent validation and human-controlled PR review.
+- **Validation:** [371 passing application tests](https://github.com/FarnazNK/finvision/actions/runs/47595659443) (119 frontend, 252 backend; one skipped), [20/20 live local-model evaluations](https://github.com/FarnazNK/finvision/actions/runs/47594985624) and a numerical privacy regression fixture.
 
-[Live demo](https://farnaznk.github.io/finvision/) · [Dashboard](https://farnaznk.github.io/finvision/app) · [API docs](https://finvision-api.vercel.app/docs) · [Factory architecture](https://github.com/FarnazNK/finvision/blob/main/docs/agentic-factory.md) · [Factory run](https://github.com/FarnazNK/finvision/actions/runs/47464652043)
+**Stack:** React, TypeScript, FastAPI, PostgreSQL, NumPy, SciPy, LangGraph, GitHub Actions.
 
-*Reference project: simulated dashboard data, advanced quantitative analytics available via API, and a controlled software factory pilot.*
+[Live demo](https://farnaznk.github.io/finvision/) · [Dashboard](https://farnaznk.github.io/finvision/app) · [API docs](https://finvision-api.vercel.app/docs) · [Architecture](https://github.com/FarnazNK/finvision#architecture) · [Investment methodology](https://github.com/FarnazNK/finvision/blob/main/docs/investment-process.md)
+
+*Reference implementation: synthetic dashboard data, advanced financial APIs, optional market-data integration and a separate software factory pilot. No trade execution.*
 
 ### [SecureShop](https://github.com/FarnazNK/secureshop-ecommerce)
 
@@ -41,13 +49,15 @@ E-commerce application with secure authentication and payment processing.
 
 [Live demo](https://secureshop-storefront.vercel.app) · [API docs](https://secureshop-api.vercel.app/api/reference)
 
-## Technical Skills
+## Technical skills
 
 **Backend:** Python, FastAPI, PostgreSQL, Redis, REST APIs
 
 **Frontend:** React, TypeScript, Next.js, Tailwind CSS
 
 **AI & LLM Engineering:** Agentic AI, Multi-Agent Orchestration, RAG, MCP, LLM Tool Calling, Structured Outputs, AI Evaluations, Guardrails
+
+**Quantitative Finance:** Portfolio Risk, Portfolio Optimization, Performance Measurement, Scenario Analysis, Backtesting, NumPy, SciPy
 
 **AI-Native Development:** Claude Code, Prompt Engineering, Context Engineering, Agent Harness Engineering, Skills, Hooks, Subagents
 
