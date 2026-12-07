@@ -1,43 +1,47 @@
 # Hi, I'm Farnaz 👋
 
-**Software Engineer | Backend & Applied AI**
+**Software Engineer · Python, Data Systems & Quantitative Computing**
 
-I build secure APIs, full-stack applications, and AI systems that are tested for accuracy and reliability.
+I build production backends, data pipelines and numerical systems that are tested, monitored and reproducible.
+
+M.Sc. in Physics (scientific computing) · 2+ years building a commercial analytics platform in industry.
 
 [LinkedIn](https://www.linkedin.com/in/farnaz-nasehi/)
 
 ## Featured projects
 
-### [Grounded Agent Platform](https://github.com/FarnazNK/grounded-agent-platform)
-
-Document-grounded AI platform with source citations, tenant-isolated data, controlled agent permissions and automated accuracy and security evaluations.
-
-[Live demo](https://grounded-agent-web.vercel.app) · [API docs](https://grounded-agent-api.vercel.app/docs)
-
 ### [FinVision](https://github.com/FarnazNK/finvision)
 
-Investment analytics platform with portfolio monitoring, quantitative risk models, portfolio optimization, performance measurement, governed financial AI and an agentic software factory.
+Investment analytics platform: portfolio risk models (covariance, VaR/CVaR, risk decomposition), constrained optimization, walk-forward backtesting and data-quality gates, served through FastAPI with a React/TypeScript dashboard. 371 tests in CI.
 
 [Live demo](https://farnaznk.github.io/finvision/) · [API docs](https://finvision-api.vercel.app/docs)
 
+### [Grounded Agent Platform](https://github.com/FarnazNK/grounded-agent-platform)
+
+Document-grounded AI platform with source citations, tenant isolation, controlled agent permissions and automated accuracy and security evaluations.
+
+[Live demo](https://grounded-agent-web.vercel.app) · [API docs](https://grounded-agent-api.vercel.app/docs)
+
 ### [SecureShop](https://github.com/FarnazNK/secureshop-ecommerce)
 
-E-commerce platform with secure authentication, role-based access control, Stripe payment processing, verified webhooks and tested inventory concurrency controls.
+E-commerce backend with secure authentication, role-based access control, Stripe payments, verified webhooks and tested inventory concurrency.
 
 [Live demo](https://secureshop-storefront.vercel.app) · [API docs](https://secureshop-api.vercel.app/api/reference)
 
-## Technical skills
+### [TxnIntel](https://github.com/FarnazNK/txn-intel)
 
-**Backend:** Python, FastAPI, PostgreSQL, Redis, REST APIs
+Transaction data pipeline with PostgreSQL bulk loading, point-in-time features, a model registry and PSI/KS drift monitoring.
 
-**Frontend:** React, TypeScript, Next.js, Tailwind CSS
+## Skills
 
-**AI & LLM Engineering:** Agentic AI, Multi-Agent Orchestration, RAG, MCP, LLM Tool Calling, Structured Outputs, AI Evaluations, Guardrails
+**Languages:** Python, SQL, TypeScript, Julia
 
-**Quantitative Finance:** Portfolio Risk, Portfolio Optimization, Performance Measurement, Scenario Analysis, Backtesting, NumPy, SciPy
+**Backend & Data:** FastAPI, PostgreSQL, Redis, REST, data validation, ETL pipelines
 
-**AI-Native Development:** Claude Code, Prompt Engineering, Context Engineering, Agent Harness Engineering, Skills, Hooks, Subagents
+**Quantitative & Numerical:** NumPy, SciPy, Pandas, optimization, risk models, backtesting, statistics
 
-**Software Engineering:** System Design, Database Design, Automated Testing, Static Analysis, Secure Software Development
+**AI & ML:** scikit-learn, RAG, LLM tool calling, agents, AI evaluations
 
-**Infrastructure & DevOps:** AWS, Terraform, Docker, Kubernetes, GitHub Actions, CI/CD, pytest, Playwright
+**Infrastructure:** AWS, Terraform, Docker, Kubernetes, GitHub Actions, CI/CD, Prometheus/Grafana
+
+**Frontend:** React, TypeScript, Next.js
