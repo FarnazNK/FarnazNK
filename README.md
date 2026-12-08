@@ -1,45 +1,24 @@
-# Hi, I'm Farnaz 👋
+# Farnaz Nasehi
 
-**Software Engineer · Backend, Data & AI Systems**
+**Software Engineer | Backend, Data & AI Systems**
 
-I build secure APIs, AI agents, data and ML pipelines, and quantitative analytics tools with Python and TypeScript, focusing on automated testing, reliability and reproducibility.
+I build secure APIs, reliable data pipelines, and AI applications with an emphasis on testing, reproducibility, and system design.
 
 [LinkedIn](https://www.linkedin.com/in/farnaz-nasehi/)
 
-## Featured projects
+## Selected projects
 
-### [FinVision](https://github.com/FarnazNK/finvision)
+- **[Grounded Agent Platform](https://github.com/FarnazNK/grounded-agent-platform)** — Multi-tenant RAG and developer agents with source citations, database-enforced isolation, and automated evaluations. [Demo](https://grounded-agent-web.vercel.app) · [API](https://grounded-agent-api.vercel.app/docs)
+- **[FinVision](https://github.com/FarnazNK/finvision)** — Investment analytics with portfolio risk models (VaR/CVaR), constrained optimization, walk-forward backtesting, and grounded AI insights. [Demo](https://farnaznk.github.io/finvision/) · [API](https://finvision-api.vercel.app/docs)
+- **[SecureShop](https://github.com/FarnazNK/secureshop-ecommerce)** — Full-stack e-commerce with JWT rotation, role-based access, idempotent Stripe test payments, and PostgreSQL concurrency tests. [Demo](https://secureshop-storefront.vercel.app) · [API](https://secureshop-api.vercel.app/api/reference)
+- **[TxnIntel](https://github.com/FarnazNK/txn-intel)** — Financial ML pipelines for anomaly detection, point-in-time features, model versioning, and drift monitoring.
+- **[AI Dev Toolkit](https://github.com/FarnazNK/ai-dev-toolkit)** — Reusable Python tooling for prompt versioning, offline LLM evaluations, and automated CI workflows.
 
-Investment analytics platform: portfolio risk models (covariance, VaR/CVaR, risk decomposition), constrained optimization, walk-forward backtesting and data-quality gates, served through FastAPI with a React/TypeScript dashboard. 371 tests in CI.
+**Additional projects:** [FlowState](https://github.com/FarnazNK/FlowState) — AI document intake and human approval workflows · [C++ Thread Pool](https://github.com/FarnazNK/cpp-thread-pool) — C++17 concurrency and task scheduling.
 
-[Live demo](https://farnaznk.github.io/finvision/) · [API docs](https://finvision-api.vercel.app/docs)
+## Technical skills
 
-### [Grounded Agent Platform](https://github.com/FarnazNK/grounded-agent-platform)
-
-Document-grounded AI platform with source citations, tenant isolation, controlled agent permissions and automated accuracy and security evaluations.
-
-[Live demo](https://grounded-agent-web.vercel.app) · [API docs](https://grounded-agent-api.vercel.app/docs)
-
-### [SecureShop](https://github.com/FarnazNK/secureshop-ecommerce)
-
-E-commerce backend with secure authentication, role-based access control, Stripe payments, verified webhooks and tested inventory concurrency.
-
-[Live demo](https://secureshop-storefront.vercel.app) · [API docs](https://secureshop-api.vercel.app/api/reference)
-
-### [TxnIntel](https://github.com/FarnazNK/txn-intel)
-
-Transaction data pipeline with PostgreSQL bulk loading, point-in-time features, a model registry and PSI/KS drift monitoring.
-
-## Skills
-
-**Languages:** Python, SQL, TypeScript, Julia
-
-**Backend & Data:** FastAPI, PostgreSQL, Redis, REST, data validation, ETL pipelines
-
-**Quantitative & Numerical:** NumPy, SciPy, Pandas, optimization, risk models, backtesting, statistics
-
-**AI & ML:** scikit-learn, RAG, LLM tool calling, agents, AI evaluations
-
-**Infrastructure:** AWS, Terraform, Docker, Kubernetes, GitHub Actions, CI/CD, Prometheus/Grafana
-
-**Frontend:** React, TypeScript, Next.js
+**Languages:** Python, SQL, TypeScript, C++  
+**Backend & data:** FastAPI, PostgreSQL, Redis, PySpark, React  
+**AI & quantitative:** RAG, LLM evaluation, scikit-learn, PyTorch, NumPy, SciPy  
+**Engineering:** Docker, GitHub Actions, CI/CD, automated testing
