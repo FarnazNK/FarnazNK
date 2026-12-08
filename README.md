@@ -1,8 +1,8 @@
 # Hi, I'm Farnaz 👋
 
-**Software Engineer · Python, Data Systems & Quantitative Computing**
+**Software Engineer · Backend, Data & AI Systems**
 
-I build production backends, data pipelines and numerical systems that are tested, monitored and reproducible.
+I build secure APIs, AI agents, data and ML pipelines, and quantitative analytics tools with Python and TypeScript, focusing on automated testing, reliability and reproducibility.
 
 [LinkedIn](https://www.linkedin.com/in/farnaz-nasehi/)
 
