@@ -30,12 +30,6 @@ Full-stack e-commerce with secure authentication, Stripe test payments, verified
 
 Financial ML pipelines for anomaly detection, churn prediction, feature engineering and model monitoring.
 
-### [AI Dev Toolkit](https://github.com/FarnazNK/ai-dev-toolkit)
-
-Python toolkit for prompt versioning, LLM evaluations and reusable CI workflows.
-
-**Other projects:** [FlowState](https://github.com/FarnazNK/FlowState) · [C++ Thread Pool](https://github.com/FarnazNK/cpp-thread-pool) · [Azure Databricks](https://github.com/FarnazNK/Microsoft-Azure-Databricks-for-Data-Engineering)
-
 ## Skills
 
 **Languages:** Python, SQL, TypeScript, Julia, C++
