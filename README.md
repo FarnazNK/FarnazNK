@@ -4,8 +4,6 @@
 
 I build production backends, data pipelines and numerical systems that are tested, monitored and reproducible.
 
-M.Sc. in Physics (scientific computing) · 2+ years building a commercial analytics platform in industry.
-
 [LinkedIn](https://www.linkedin.com/in/farnaz-nasehi/)
 
 ## Featured projects
