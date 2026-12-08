@@ -14,8 +14,6 @@ I build secure APIs, reliable data pipelines, and AI applications with an emphas
 - **[TxnIntel](https://github.com/FarnazNK/txn-intel)** — Financial ML pipelines for anomaly detection, point-in-time features, model versioning, and drift monitoring.
 - **[AI Dev Toolkit](https://github.com/FarnazNK/ai-dev-toolkit)** — Reusable Python tooling for prompt versioning, offline LLM evaluations, and automated CI workflows.
 
-**Additional projects:** [FlowState](https://github.com/FarnazNK/FlowState) — AI document intake and human approval workflows · [C++ Thread Pool](https://github.com/FarnazNK/cpp-thread-pool) — C++17 concurrency and task scheduling.
-
 ## Technical skills
 
 **Languages:** Python, SQL, TypeScript, C++  
