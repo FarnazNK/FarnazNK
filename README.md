@@ -10,25 +10,25 @@ I build reliable backend, AI and data systems.
 
 ### [FinVision](https://github.com/FarnazNK/finvision)
 
-Portfolio risk modeling, constrained optimization, walk-forward backtesting and financial analytics. FastAPI and React.
+Investment analytics platform: portfolio risk models (covariance, VaR/CVaR, risk decomposition), constrained optimization, walk-forward backtesting and data-quality gates, served through FastAPI with a React/TypeScript dashboard. Automated numerical validation and CI tests.
 
 [Live demo](https://farnaznk.github.io/finvision/) · [API docs](https://finvision-api.vercel.app/docs)
 
 ### [Grounded Agent Platform](https://github.com/FarnazNK/grounded-agent-platform)
 
-Multi-tenant RAG and AI agents with source citations, access controls and automated evaluations.
+Document-grounded AI platform with source citations, tenant isolation, controlled agent permissions and automated accuracy and security evaluations.
 
 [Live demo](https://grounded-agent-web.vercel.app) · [API docs](https://grounded-agent-api.vercel.app/docs)
 
 ### [SecureShop](https://github.com/FarnazNK/secureshop-ecommerce)
 
-Full-stack e-commerce with secure authentication, Stripe test payments, verified webhooks and concurrency testing.
+Full-stack e-commerce with secure authentication, role-based access control, Stripe test-mode payments, signature-verified webhooks and tested inventory concurrency.
 
 [Live demo](https://secureshop-storefront.vercel.app) · [API docs](https://secureshop-api.vercel.app/api/reference)
 
 ### [TxnIntel](https://github.com/FarnazNK/txn-intel)
 
-Financial ML pipelines for anomaly detection, churn prediction, feature engineering and model monitoring.
+Financial ML pipelines for anomaly detection, churn prediction and recommendations, with PostgreSQL bulk loading, point-in-time features, a model registry and PSI/KS drift monitoring.
 
 ## Skills
 
