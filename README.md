@@ -1,8 +1,8 @@
 # Hi, I'm Farnaz 👋
 
-**Software Engineer · Backend, Data & AI**
+**Software Engineer · Backend, AI, Data & Quantitative Computing**
 
-I build reliable backend, AI and data systems.
+I build full-stack applications, secure APIs, AI agents, machine learning pipelines and quantitative systems, with an emphasis on system architecture, security, performance and reliability.
 
 [LinkedIn](https://www.linkedin.com/in/farnaz-nasehi/)
 
