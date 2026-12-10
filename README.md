@@ -1,45 +1,64 @@
-# Hi, I'm Farnaz 👋
+# Hi, I'm Farnaz
 
-**Software Engineer · Backend, AI, Data & Quantitative Computing**
+**Software Engineer | Backend, Full-Stack, AI & Data Systems**
 
-I build full-stack applications, secure APIs, AI agents, machine learning pipelines and quantitative systems, with an emphasis on system architecture, security, performance and reliability.
+I build software for data-intensive applications, full-stack products and AI systems. My background is in scientific computing and software engineering, with hands-on experience in system design, concurrency, performance optimization, secure APIs and machine learning.
+
+M.Sc. Physics — Data Analysis & Scientific Computing, University of Calgary
 
 [LinkedIn](https://www.linkedin.com/in/farnaz-nasehi/)
 
 ## Featured projects
 
-### [FinVision](https://github.com/FarnazNK/finvision)
+### [FinVision — Investment Analytics & AI](https://github.com/FarnazNK/finvision)
 
-Investment analytics platform: portfolio risk models (covariance, VaR/CVaR, risk decomposition), constrained optimization, walk-forward backtesting and data-quality gates, served through FastAPI with a React/TypeScript dashboard. Automated numerical validation and CI tests.
+Full-stack investment analytics platform with portfolio risk models, constrained optimization, backtesting, data-quality checks and an AI assistant backed by deterministic analytics tools. Built with React, TypeScript, FastAPI and PostgreSQL, with automated numerical validation and CI tests. The public demo uses simulated financial data.
 
 [Live demo](https://farnaznk.github.io/finvision/) · [API docs](https://finvision-api.vercel.app/docs)
 
-### [Grounded Agent Platform](https://github.com/FarnazNK/grounded-agent-platform)
+### [Grounded Agent Platform — AI Agents & Retrieval](https://github.com/FarnazNK/grounded-agent-platform)
 
-Document-grounded AI platform with source citations, tenant isolation, controlled agent permissions and automated accuracy and security evaluations.
+Multi-tenant document Q&A and developer-agent platform with hybrid retrieval, source citations, evidence-based refusal, role-specific tool permissions, PostgreSQL row-level security, audit logging and automated accuracy and security evaluations.
 
 [Live demo](https://grounded-agent-web.vercel.app) · [API docs](https://grounded-agent-api.vercel.app/docs)
 
-### [SecureShop](https://github.com/FarnazNK/secureshop-ecommerce)
+### [Production Engineering Platform — Developer Infrastructure](https://github.com/FarnazNK/production-engineering-platform)
 
-Full-stack e-commerce with secure authentication, role-based access control, Stripe test-mode payments, signature-verified webhooks and tested inventory concurrency.
+Self-hosted software factory for service generation, automated testing and release management. Includes a FastAPI control plane, PostgreSQL connection pooling, transactional idempotency, concurrent request deduplication, container security scanning, Kubernetes deployment configurations, canary releases and Prometheus monitoring.
+
+### [SecureShop — Full-Stack E-commerce](https://github.com/FarnazNK/secureshop-ecommerce)
+
+E-commerce application with authentication, role-based access control, Stripe test-mode payments, signature-verified webhooks and inventory concurrency tests.
 
 [Live demo](https://secureshop-storefront.vercel.app) · [API docs](https://secureshop-api.vercel.app/api/reference)
 
-### [TxnIntel](https://github.com/FarnazNK/txn-intel)
+### [TxnIntel — Machine Learning & Risk Analytics](https://github.com/FarnazNK/txn-intel)
 
-Financial ML pipelines for anomaly detection, churn prediction and recommendations, with PostgreSQL bulk loading, point-in-time features, a model registry and PSI/KS drift monitoring.
+ML pipelines for anomaly detection, churn prediction and recommendations, with point-in-time features, PostgreSQL bulk loading, time-based model evaluation, a model registry and PSI/KS drift monitoring.
 
-## Skills
+### [AI Dev Toolkit — LLM Developer Tooling](https://github.com/FarnazNK/ai-dev-toolkit)
 
-**Languages:** Python, SQL, TypeScript, Julia, C++
+Reusable Python toolkit for versioned prompts, sandboxed templates, offline evaluations, CI regression checks and Claude Code skills. Includes multi-provider adapters; live provider integrations are not yet verified.
 
-**Backend & Data:** FastAPI, PostgreSQL, Redis, REST, data validation, ETL pipelines, PySpark, Delta Lake
+## Other projects
 
-**Quantitative & Numerical:** NumPy, SciPy, Pandas, optimization, risk models, backtesting, statistics
+- [C++ Thread Pool](https://github.com/FarnazNK/cpp-thread-pool) — C++17 thread pool with futures, exception propagation and graceful shutdown.
+- [Energy Data Agent](https://github.com/FarnazNK/energy-data-agent) — tool-calling analytics agent with deterministic calculations, read-only SQL and evidence validation on synthetic data.
 
-**AI & ML:** scikit-learn, PyTorch, TensorFlow/Keras, RAG, LLM tool calling, agents, AI evaluations
+## Technical skills
 
-**Infrastructure:** AWS, Terraform, Docker, Kubernetes, GitHub Actions, CI/CD, Prometheus/Grafana
+**Languages:** Python, TypeScript, JavaScript, SQL, Julia, C++
+
+**Backend & System Design:** FastAPI, REST APIs, webhooks, PostgreSQL, Redis, SQLAlchemy, modular architecture, concurrency, caching, memory management, idempotency, performance optimization
 
 **Frontend:** React, TypeScript, Next.js
+
+**AI & ML:** RAG, hybrid retrieval, embeddings, pgvector, LangGraph, MCP, tool calling, LLM evaluations, scikit-learn, PyTorch, TensorFlow/Keras
+
+**Data & Scientific Computing:** NumPy, SciPy, Pandas, ETL, PySpark, Delta Lake, numerical optimization, statistics, risk models, backtesting
+
+**Infrastructure & Delivery:** AWS, Terraform, Docker, Kubernetes, GitHub Actions, CI/CD, Linux, Prometheus, Grafana
+
+**Security & Testing:** RBAC, least privilege, input validation, privacy controls, prompt-injection defenses, pytest, automated integration tests, code review
+
+**AI-assisted development:** Claude Code, Codex, specialized development agents, automated evaluations and human review
