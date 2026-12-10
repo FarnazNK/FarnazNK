@@ -1,8 +1,8 @@
 # Hi, I'm Farnaz
 
-**Software Engineer | Backend, Full-Stack, AI & Data Systems**
+**Software Engineer | Backend, Full-Stack, AI, Data & Quantitative Finance**
 
-I build software for data-intensive applications, full-stack products and AI systems. My background is in scientific computing and software engineering, with hands-on experience in system design, concurrency, performance optimization, secure APIs and machine learning.
+I build software for data-intensive applications, full-stack products and AI systems. My background is in scientific computing and software engineering, with hands-on experience in system design, concurrency, performance optimization, secure APIs and machine learning. I also work on quantitative finance projects involving portfolio risk, constrained optimization, financial time series and backtesting.
 
 M.Sc. Physics — Data Analysis & Scientific Computing, University of Calgary
 
@@ -12,7 +12,7 @@ M.Sc. Physics — Data Analysis & Scientific Computing, University of Calgary
 
 ### [FinVision — Investment Analytics & AI](https://github.com/FarnazNK/finvision)
 
-Full-stack investment analytics platform with portfolio risk models, constrained optimization, backtesting, data-quality checks and an AI assistant backed by deterministic analytics tools. Built with React, TypeScript, FastAPI and PostgreSQL, with automated numerical validation and CI tests. The public demo uses simulated financial data.
+Full-stack investment analytics platform with portfolio risk models (covariance, VaR/CVaR, risk decomposition), constrained optimization, walk-forward backtesting, data-quality checks and an AI assistant backed by deterministic analytics tools. Built with React, TypeScript, FastAPI and PostgreSQL, with automated numerical validation and CI tests. The public demo uses simulated financial data.
 
 [Live demo](https://farnaznk.github.io/finvision/) · [API docs](https://finvision-api.vercel.app/docs)
 
@@ -56,6 +56,8 @@ Reusable Python toolkit for versioned prompts, sandboxed templates, offline eval
 **AI & ML:** RAG, hybrid retrieval, embeddings, pgvector, LangGraph, MCP, tool calling, LLM evaluations, scikit-learn, PyTorch, TensorFlow/Keras
 
 **Data & Scientific Computing:** NumPy, SciPy, Pandas, ETL, PySpark, Delta Lake, numerical optimization, statistics, risk models, backtesting
+
+**Quantitative Finance:** Portfolio optimization, covariance estimation, VaR/CVaR, risk decomposition, financial time series, scenario analysis, walk-forward backtesting, performance measurement
 
 **Infrastructure & Delivery:** AWS, Terraform, Docker, Kubernetes, GitHub Actions, CI/CD, Linux, Prometheus, Grafana
 
