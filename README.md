@@ -43,7 +43,6 @@ Reusable Python toolkit for versioned prompts, sandboxed templates, offline eval
 ## Other projects
 
 - [C++ Thread Pool](https://github.com/FarnazNK/cpp-thread-pool) — C++17 thread pool with futures, exception propagation and graceful shutdown.
-- [Energy Data Agent](https://github.com/FarnazNK/energy-data-agent) — tool-calling analytics agent with deterministic calculations, read-only SQL and evidence validation on synthetic data.
 
 ## Technical skills
 
