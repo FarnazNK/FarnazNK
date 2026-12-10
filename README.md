@@ -10,39 +10,53 @@ M.Sc. Physics — Data Analysis & Scientific Computing, University of Calgary
 
 ## Featured projects
 
-### [FinVision — Investment Analytics & AI](https://github.com/FarnazNK/finvision)
+### Quantitative Finance
+
+**[FinVision — Investment Analytics & AI](https://github.com/FarnazNK/finvision)**
 
 Full-stack investment analytics platform with portfolio risk models (covariance, VaR/CVaR, risk decomposition), constrained optimization, walk-forward backtesting, data-quality checks and an AI assistant backed by deterministic analytics tools. Built with React, TypeScript, FastAPI and PostgreSQL, with automated numerical validation and CI tests. The public demo uses simulated financial data.
 
 [Live demo](https://farnaznk.github.io/finvision/) · [API docs](https://finvision-api.vercel.app/docs)
 
-### [Grounded Agent Platform — AI Agents & Retrieval](https://github.com/FarnazNK/grounded-agent-platform)
+### AI & Agentic Systems
+
+**[Grounded Agent Platform — AI Agents & Retrieval](https://github.com/FarnazNK/grounded-agent-platform)**
 
 Multi-tenant document Q&A and developer-agent platform with hybrid retrieval, source citations, evidence-based refusal, role-specific tool permissions, PostgreSQL row-level security, audit logging and automated accuracy and security evaluations.
 
 [Live demo](https://grounded-agent-web.vercel.app) · [API docs](https://grounded-agent-api.vercel.app/docs)
 
-### [Production Engineering Platform — Developer Infrastructure](https://github.com/FarnazNK/production-engineering-platform)
+### Machine Learning & MLOps
+
+**[TxnIntel — Machine Learning & Risk Analytics](https://github.com/FarnazNK/txn-intel)**
+
+ML pipelines for anomaly detection, churn prediction and recommendations, with point-in-time features, PostgreSQL bulk loading, time-based model evaluation, a model registry and PSI/KS drift monitoring.
+
+### Platform Engineering & DevOps
+
+**[Production Engineering Platform — Developer Infrastructure](https://github.com/FarnazNK/production-engineering-platform)**
 
 Self-hosted software factory for service generation, automated testing and release management. Includes a FastAPI control plane, PostgreSQL connection pooling, transactional idempotency, concurrent request deduplication, container security scanning, Kubernetes deployment configurations, canary releases and Prometheus monitoring.
 
-### [SecureShop — Full-Stack E-commerce](https://github.com/FarnazNK/secureshop-ecommerce)
+### Full-Stack & Backend Engineering
+
+**[SecureShop — Full-Stack E-commerce](https://github.com/FarnazNK/secureshop-ecommerce)**
 
 E-commerce application with authentication, role-based access control, Stripe test-mode payments, signature-verified webhooks and inventory concurrency tests.
 
 [Live demo](https://secureshop-storefront.vercel.app) · [API docs](https://secureshop-api.vercel.app/api/reference)
 
-### [TxnIntel — Machine Learning & Risk Analytics](https://github.com/FarnazNK/txn-intel)
+### Developer Tooling
 
-ML pipelines for anomaly detection, churn prediction and recommendations, with point-in-time features, PostgreSQL bulk loading, time-based model evaluation, a model registry and PSI/KS drift monitoring.
-
-### [AI Dev Toolkit — LLM Developer Tooling](https://github.com/FarnazNK/ai-dev-toolkit)
+**[AI Dev Toolkit — LLM Developer Tooling](https://github.com/FarnazNK/ai-dev-toolkit)**
 
 Reusable Python toolkit for versioned prompts, sandboxed templates, offline evaluations, CI regression checks and Claude Code skills. Includes multi-provider adapters; live provider integrations are not yet verified.
 
-## Other projects
+### Systems Programming & Concurrency
 
-- [C++ Thread Pool](https://github.com/FarnazNK/cpp-thread-pool) — C++17 thread pool with futures, exception propagation and graceful shutdown.
+**[C++ Thread Pool](https://github.com/FarnazNK/cpp-thread-pool)**
+
+Dependency-free C++17 thread pool with generic task submission, futures, exception propagation, parallel task execution and graceful shutdown.
 
 ## Technical skills
 
