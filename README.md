@@ -4,9 +4,9 @@ M.Sc. Physics — Data Analysis & Scientific Computing, University of Calgary ·
 
 ## Selected work
 
-**[FinVision](https://github.com/FarnazNK/finvision)** — Quantitative research and investment analytics. Constrained portfolio optimization, covariance estimation, risk decomposition and walk-forward backtesting with numerical and no-look-ahead tests. The public demo uses simulated market data.
+**[FinVision](https://github.com/FarnazNK/finvision)** — Quantitative finance and governed financial AI. Portfolio optimization, risk modeling, walk-forward backtesting, market-data integration and tool-calling LLMs with numerical verification, citations and deterministic fallbacks. A separate LangGraph/Ollama development workflow orchestrates architecture, implementation, security and QA reviews.
 
-[Quantitative methodology](https://github.com/FarnazNK/finvision/blob/main/docs/quantitative-finance.md) · [Backtesting tests](https://github.com/FarnazNK/finvision/blob/main/ai-service/tests/test_risk_backtesting.py) · [Demo](https://farnaznk.github.io/finvision/)
+[Quantitative methodology](https://github.com/FarnazNK/finvision/blob/main/docs/quantitative-finance.md) · [AI implementation](https://github.com/FarnazNK/finvision/blob/main/ai-service/app/llm.py) · [Agentic workflow](https://github.com/FarnazNK/finvision/blob/main/scripts/factory_graph.py) · [Demo](https://farnaznk.github.io/finvision/)
 
 **[Grounded Agent Platform](https://github.com/FarnazNK/grounded-agent-platform)** — Multi-tenant retrieval and agentic systems. Hybrid search, evidence-based refusal, transaction-scoped PostgreSQL row-level security and policy-controlled agent execution.
 
