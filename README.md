@@ -12,7 +12,7 @@ M.Sc. Physics — Data Analysis & Scientific Computing, University of Calgary
 
 ### Quantitative Finance
 
-**[FinVision — Investment Analytics & AI](https://github.com/FarnazNK/finvision)**
+**[FinVision — Market Intelligence, Quantitative Analytics & Reliable Financial AI](https://github.com/FarnazNK/finvision)**
 
 Full-stack investment analytics platform with portfolio risk models (covariance, VaR/CVaR, risk decomposition), constrained optimization, walk-forward backtesting, data-quality checks and an AI assistant backed by deterministic analytics tools. Built with React, TypeScript, FastAPI and PostgreSQL, with automated numerical validation and CI tests. The public demo uses simulated financial data.
 
