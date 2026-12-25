@@ -4,11 +4,11 @@ M.Sc. Physics — Data Analysis & Scientific Computing, University of Calgary ·
 
 ## Selected work
 
-**[FinVision](https://github.com/FarnazNK/finvision)** — Shows what past currency drops could mean for your money, using real Bank of Canada rates. Python calculates every number, an AI model explains the result, and code checks the answer. Includes risk and portfolio models, backtesting, results checked in **kdb+/q**, a daily AI limit, shared rate limiting and optional LangSmith monitoring.
+**[FinVision](https://github.com/FarnazNK/finvision)** — Shows what past currency drops could mean for your money, using real Bank of Canada rates. Python calculates every number, an AI model explains the result, and code checks the answer. Includes risk and portfolio models, backtesting, results checked in **kdb+/q**, a daily AI limit and shared rate limiting.
 
 [Live site](https://farnaznk.github.io/finvision/) · [q code](https://github.com/FarnazNK/finvision/blob/main/market_lab/q/fx_check.q) · [Quant methods](https://github.com/FarnazNK/finvision/blob/main/docs/quantitative-finance.md) · [AI answer checks](https://github.com/FarnazNK/finvision/blob/main/ai-service/app/guardrails.py)
 
-**[Grounded Agent Platform](https://github.com/FarnazNK/grounded-agent-platform)** — Multi-tenant AI infrastructure and agentic systems. Hybrid retrieval, structured extraction, policy-controlled agents, PostgreSQL row-level security, automated evaluations and cloud-native architecture.
+**[Grounded Agent Platform](https://github.com/FarnazNK/grounded-agent-platform)** — Multi-tenant AI infrastructure and agentic systems. Hybrid retrieval, structured extraction, policy-controlled agents, PostgreSQL row-level security, automated evaluations, optional LangSmith tracing and cloud-native architecture.
 
 [Retrieval](https://github.com/FarnazNK/grounded-agent-platform/blob/feature/react-workspace-ui/src/rag_agent/retrieval.py) · [Agent harness](https://github.com/FarnazNK/grounded-agent-platform/blob/feature/react-workspace-ui/src/rag_agent/agent/harness.py) · [Tenant isolation tests](https://github.com/FarnazNK/grounded-agent-platform/blob/feature/react-workspace-ui/tests/test_row_level_security.py) · [Demo](https://grounded-agent-web.vercel.app)
 
