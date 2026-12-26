@@ -4,7 +4,7 @@ M.Sc. Physics — Data Analysis & Scientific Computing, University of Calgary ·
 
 ## Selected work
 
-**[FinVision](https://github.com/FarnazNK/finvision)** — Shows what past currency drops could have cost you, using real Bank of Canada rates. Python does the math, AI explains it, and code checks every number. Drop and volatility results are cross-checked in **kdb+/q**.
+**[FinVision](https://github.com/FarnazNK/finvision)** — Shows what past currency drops could have cost you, using real Bank of Canada rates. AI picks which facts answer your question, and code does the math and writes the answer, so the AI cannot make up a number. Tested weekly with real questions. Drop and volatility results are cross-checked in **kdb+/q**.
 
 [Live site](https://farnaznk.github.io/finvision/) · [q code](https://github.com/FarnazNK/finvision/blob/main/market_lab/q/fx_check.q) · [Quant methods](https://github.com/FarnazNK/finvision/blob/main/docs/quantitative-finance.md) · [AI answer checks](https://github.com/FarnazNK/finvision/blob/main/ai-service/app/guardrails.py)
 
