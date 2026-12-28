@@ -1,4 +1,4 @@
-Software engineering, AI systems and quantitative computing.
+Software engineering, applied AI and quantitative computing.
 
 M.Sc. Physics — Data Analysis & Scientific Computing, University of Calgary · [LinkedIn](https://www.linkedin.com/in/farnaz-nasehi/)
 
