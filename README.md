@@ -45,7 +45,7 @@ Versioned, validated prompts with an eval harness, reusable GitHub Actions workf
 
 ## Skills
 
-- **Languages:** Python, TypeScript, SQL, C++, q (learning)
+- **Languages:** Python, TypeScript, SQL, q (learning)
 - **AI engineering:** RAG, LLM evals, agents and tool calling, MCP, Claude Code, guardrails, prompt-injection defenses
 - **Backend:** FastAPI, PostgreSQL, Redis, idempotency, concurrency, payments (Stripe)
 - **Platform:** Docker, Kubernetes, Argo CD / Rollouts, GitHub Actions, Prometheus, Grafana, Trivy, Cosign
