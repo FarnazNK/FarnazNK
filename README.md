@@ -41,9 +41,6 @@ Generates a new service with tests, CI/CD, Kubernetes manifests and monitoring, 
 ### [AI Dev Toolkit](https://github.com/FarnazNK/ai-dev-toolkit): shared LLM engineering tooling
 Versioned, validated prompts with an eval harness, reusable GitHub Actions workflows (Python CI, prompt evals, AI pull-request review) and a Claude Code plugin.
 
-### Also
-[TxnIntel](https://github.com/FarnazNK/txn-intel): transaction anomaly detection, churn and recommendation models (PyTorch, TensorFlow) with a model registry and drift monitoring · [cpp-thread-pool](https://github.com/FarnazNK/cpp-thread-pool): dependency-free C++17 thread pool
-
 ---
 
 ## Skills
