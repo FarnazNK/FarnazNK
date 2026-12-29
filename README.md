@@ -1,52 +1,51 @@
 # Farnaz Nasehi
 
-**Backend, AI and quantitative software engineering** · M.Sc. Physics (Data Analysis & Scientific Computing), University of Calgary · [LinkedIn](https://www.linkedin.com/in/farnaz-nasehi/)
+**AI Engineer & Software Engineer** · M.Sc. Physics (Data Analysis & Scientific Computing), University of Calgary · [LinkedIn](https://www.linkedin.com/in/farnaz-nasehi/)
 
-I build systems that have to be right, not just run: payments that never charge twice, AI answers that cite their sources or refuse, finance figures computed by tested code instead of a language model, and releases that stop themselves when something looks wrong.
+I build AI and backend systems designed to be trusted in production: multi-step agents whose quotes and numbers are verified by code, RAG APIs that cite sources or refuse, payment flows that never double-charge, and CI/CD pipelines that verify signatures and stop bad releases automatically.
 
 ---
 
 ## Selected work
 
-### [FinVision](https://github.com/FarnazNK/finvision): cash-flow and currency risk
-Shows a Canadian business which foreign-currency bill would leave it short, on what date and by how much, using Bank of Canada rates. An AI agent answers questions and drafts a way out, but code does the maths and checks every quote and number before you see it.
+### [FinVision](https://github.com/FarnazNK/finvision): verified multi-step AI agent
+Full-stack applied AI app where the model investigates conflicting contracts and emails, quotes terms, and drafts a payment plan — while deterministic code enforces every rule, quote, and calculation.
 
-- **790 automated tests** (208 frontend, 582 backend) plus browser tests at six screen sizes
-- Python and **kdb+/q** produce the same currency figures in 6 of 6 cross-checks
-- Invoice reader: 48 of 48 fields read correctly or left blank on test invoices; live AI currency answers scored 38 of 40
-- MCP server, privacy masking and guardrails; [live demo](https://farnaznk.github.io/finvision/) · [API docs](https://finvision-api.vercel.app/docs)
+- **Untrusted-LLM architecture:** verbatim quote checks, newer-signed-contract precedence enforced in code, zero LLM math, and human approval before any action is sent
+- **Privacy & guardrails:** on-device invoice OCR (48/48 fields read or left blank on 12 test invoices), daily usage caps, circuit breaker, kill switch, and **38/40** live AI score
+- **793 automated tests** (209 frontend, 584 backend), browser tests at six screen sizes, and **6/6** cross-check agreement with a second engine (**kdb+/q**)
+- [Live demo](https://farnaznk.github.io/finvision/) · [API docs](https://finvision-api.vercel.app/docs)
 
-### [Grounded Agent Platform](https://github.com/FarnazNK/grounded-agent-platform): document Q&A with citations
-Multi-tenant RAG API that answers only from a workspace's own documents, cites them, and refuses when the evidence isn't there.
+### [Grounded Agent Platform](https://github.com/FarnazNK/grounded-agent-platform): multi-tenant RAG API
+Document Q&A service that answers only from a workspace's own documents, cites them, and refuses when evidence is missing.
 
-- Hybrid search (pgvector + full-text) with reranking: correct-document citations **60% → 86%**, mean reciprocal rank **0.74 → 0.91** on a held-out set, for under 1 ms added p95 latency
+- Hybrid search (`pgvector` + full-text) with reranking: correct-document citations **60% → 86%**, MRR **0.74 → 0.91** on a held-out set, for under 1 ms added p95 latency
 - Structured extraction: 63/63 valid samples accepted, 11/11 invalid ones rejected
-- PostgreSQL row-level security, prompt-injection filtering, PII redaction, hash-chained audit log
-- Planner / coder / reviewer agent with code-enforced tool permissions; [demo](https://grounded-agent-web.vercel.app)
+- PostgreSQL row-level security, prompt-injection filtering, PII redaction, hash-chained audit log, and a planner/coder/reviewer agent with code-enforced tool permissions
+- [Live demo](https://grounded-agent-web.vercel.app)
 
-### [SecureShop](https://github.com/FarnazNK/secureshop-ecommerce): secure commerce backend
-FastAPI + React store with Stripe test-mode checkout, built around the OWASP Top 10.
+### [SecureShop](https://github.com/FarnazNK/secureshop-ecommerce): secure full-stack backend
+FastAPI + React commerce backend with Stripe test-mode checkout, hardened around the OWASP Top 10.
 
 - **182 req/s with 0% unexpected errors** in a local k6 load test (2 processes, 2-vCPU machine), [results](https://github.com/FarnazNK/secureshop-ecommerce/blob/main/load/README.md)
-- Under every load level: 200 buyers racing for 50 units → exactly 50 orders; ~3,600 retried checkouts all returned the original order
+- Concurrency & idempotency: 200 buyers racing for 50 units → exactly 50 orders; ~3,600 retried checkouts all returned the original order
 - Refresh-token rotation with reuse detection, RBAC, shared rate limiting, circuit breaker for Stripe outages; 71 backend tests
 
-### [Production Engineering Platform](https://github.com/FarnazNK/production-engineering-platform): safe service delivery
-Generates a new service with tests, CI/CD, Kubernetes manifests and monitoring, then ships it in a way that catches bad releases.
+### [Production Engineering Platform](https://github.com/FarnazNK/production-engineering-platform): safe CI/CD & service delivery
+Service generator, control plane, and GitOps pipeline built with SHA-pinned GitHub Actions, Kubernetes, and Argo Rollouts.
 
-- Each image is built once, scanned with Trivy, published by digest, **signed with Cosign** and given an SPDX SBOM, [verifiable publicly](https://github.com/FarnazNK/production-engineering-platform#verified-results)
-- Argo Rollouts canary (20% → 50%) that stops on >1% errors or >5% slow requests, judged on the new version's own metrics
-- 42 tests + 6 PostgreSQL integration tests, coverage floor enforced in CI; dependency updates merged only after green CI
+- Immutable release flow: Trivy HIGH/CRITICAL vuln & secret scans, SPDX 2.3 SBOM schema check, **Cosign signing & attestation** verified by digest, [public run](https://github.com/FarnazNK/production-engineering-platform#verified-results)
+- Argo Rollouts canary (20% → 50%) with candidate-scoped Prometheus checks (>1% errors or >5% slow requests >0.5s stops rollout)
+- Transactional idempotency keys (`FOR UPDATE` + SHA-256 payload fingerprint), bounded Postgres pool, non-root read-only containers; 42 tests + 6 PostgreSQL integration tests
 
-### [AI Dev Toolkit](https://github.com/FarnazNK/ai-dev-toolkit): shared LLM engineering tooling
-Versioned, validated prompts with an eval harness, reusable GitHub Actions workflows (Python CI, prompt evals, AI pull-request review) and a Claude Code plugin.
+### [AI Dev Toolkit](https://github.com/FarnazNK/ai-dev-toolkit): shared LLM tooling
+Versioned, validated prompts with an eval harness, reusable GitHub Actions workflows (Python CI, prompt evals, AI PR review), and a Claude Code plugin.
 
 ---
 
 ## Skills
 
-- **Languages:** Python, TypeScript, SQL, q (learning)
-- **AI engineering:** RAG, LLM evals, agents and tool calling, MCP, Claude Code, guardrails, prompt-injection defenses
-- **Backend:** FastAPI, PostgreSQL, Redis, idempotency, concurrency, payments (Stripe)
-- **Platform:** Docker, Kubernetes, Argo CD / Rollouts, GitHub Actions, Prometheus, Grafana, Trivy, Cosign
-- **Quant and ML:** NumPy, SciPy, risk modeling, volatility, backtesting, kdb+/q, PyTorch, scikit-learn
+- **AI Engineering:** multi-step tool-calling agents, deterministic verification, RAG (`pgvector`), LLM evals, MCP, guardrails, prompt-injection defenses, Claude Code
+- **Software Engineering:** Python, TypeScript, SQL, FastAPI, React, PostgreSQL, Redis, idempotency, concurrency, REST APIs, Stripe
+- **Infrastructure & Delivery:** Docker, Kubernetes, Argo CD / Rollouts, GitHub Actions, Prometheus, Grafana, Trivy, Cosign, Playwright
+- **Data & Scientific Computing:** NumPy, SciPy, scikit-learn, statistical testing, kdb+/q (learning)
