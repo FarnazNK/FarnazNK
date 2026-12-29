@@ -2,7 +2,7 @@
 
 **AI Engineer & Software Engineer** · M.Sc. Physics (Data Analysis & Scientific Computing), University of Calgary · [LinkedIn](https://www.linkedin.com/in/farnaz-nasehi/)
 
-I build AI and backend systems designed to be trusted in production: multi-step agents whose quotes and numbers are verified by code, RAG APIs that cite sources or refuse, payment flows that never double-charge, and CI/CD pipelines that verify signatures and stop bad releases automatically.
+I build AI and backend systems designed to be trusted in production: multi-step agents whose quotes and numbers are verified by code, RAG APIs that cite sources or refuse, payment flows that never double-charge, CI/CD pipelines that verify signatures and stop bad releases automatically, and agent loops that fix broken builds under test.
 
 ---
 
@@ -32,11 +32,13 @@ FastAPI + React commerce backend with Stripe test-mode checkout, hardened around
 - Refresh-token rotation with reuse detection, RBAC, shared rate limiting, circuit breaker for Stripe outages; 71 backend tests
 
 ### [Production Engineering Platform](https://github.com/FarnazNK/production-engineering-platform): safe CI/CD & service delivery
-Service generator, control plane, and GitOps pipeline built with SHA-pinned GitHub Actions, Kubernetes, and Argo Rollouts.
+Service generator, control plane, GitOps pipeline and an AI repair loop, built with SHA-pinned GitHub Actions, Kubernetes, and Argo Rollouts.
 
 - Immutable release flow: Trivy HIGH/CRITICAL vuln & secret scans, SPDX 2.3 SBOM schema check, **Cosign signing & attestation** verified by digest, [public run](https://github.com/FarnazNK/production-engineering-platform#verified-results)
 - Argo Rollouts canary (20% → 50%) with candidate-scoped Prometheus checks (>1% errors or >5% slow requests >0.5s stops rollout)
-- Transactional idempotency keys (`FOR UPDATE` + SHA-256 payload fingerprint), bounded Postgres pool, non-root read-only containers; 42 tests + 6 PostgreSQL integration tests
+- **AI repair loop for broken dependency updates:** finds failing Dependabot PRs, has Gemini (free tier) propose a bounded fix (≤3 files, ≤200 lines), re-runs the tests, rejects fixes that delete tests or assertions, and hands verified fixes to a human; never merges. Logs are treated as untrusted, there is an off switch, and token, time and cost are recorded for every run
+- [Model vs harness comparison](https://github.com/FarnazNK/production-engineering-platform/blob/main/docs/fix-loop.md#model-vs-harness-comparison): default model **6/6** with the full harness vs **5/6** with a bare prompt; the harness caught a model making tests pass by deleting a check
+- Transactional idempotency keys (`FOR UPDATE` + SHA-256 payload fingerprint), bounded Postgres pool, non-root read-only containers; 73 tests + 6 PostgreSQL integration tests
 
 ### [AI Dev Toolkit](https://github.com/FarnazNK/ai-dev-toolkit): shared LLM tooling
 Versioned, validated prompts with an eval harness, reusable GitHub Actions workflows (Python CI, prompt evals, AI PR review), and a Claude Code plugin.
@@ -45,7 +47,7 @@ Versioned, validated prompts with an eval harness, reusable GitHub Actions workf
 
 ## Skills
 
-- **AI Engineering:** multi-step tool-calling agents, deterministic verification, RAG (`pgvector`), LLM evals, MCP, guardrails, prompt-injection defenses, Claude Code
+- **AI Engineering:** multi-step tool-calling agents, autonomous agent loops with human review, deterministic verification, RAG (`pgvector`), LLM evals, MCP, guardrails, prompt-injection defenses, Claude Code
 - **Software Engineering:** Python, TypeScript, SQL, FastAPI, React, PostgreSQL, Redis, idempotency, concurrency, REST APIs, Stripe
 - **Infrastructure & Delivery:** Docker, Kubernetes, Argo CD / Rollouts, GitHub Actions, Prometheus, Grafana, Trivy, Cosign, Playwright
 - **Data & Scientific Computing:** NumPy, SciPy, scikit-learn, statistical testing, kdb+/q (learning)
