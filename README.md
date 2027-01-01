@@ -9,6 +9,8 @@
 ### [FinVision](https://github.com/FarnazNK/finvision) · [Demo](https://farnaznk.github.io/finvision/)
 AI agent that searches conflicting contracts for a way to cover a bill, then drafts the email.
 - Code rejects any plan with a wrong quote, an outdated contract or a balance that still falls short
+- Scored **27 of 30** on a live agent test with conflicting contracts and trick questions
+- An audit trail records every step, every rejection and who approved the plan
 - Invoice photos are read in the browser and never uploaded
 
 ### [Grounded Agent Platform](https://github.com/FarnazNK/grounded-agent-platform) · [Demo](https://grounded-agent-web.vercel.app)
